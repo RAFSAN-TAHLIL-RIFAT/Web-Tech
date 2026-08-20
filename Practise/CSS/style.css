@@ -1,0 +1,23 @@
+header {
+    text-align: center;
+    background: #f1f1f1;
+    padding: 10px;
+}
+
+.main-content {
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+
+fieldset {
+    width: 40%;
+}
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background: #f1f1f1;
+}

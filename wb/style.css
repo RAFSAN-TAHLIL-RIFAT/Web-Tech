@@ -1,0 +1,25 @@
+p {
+  color: blue;
+  font-size: 16px;
+}
+h1, p {
+  color:red;
+  font-size: 20px;
+}
+div p {
+  color: green;
+}
+p:first-child {
+  font-weight: bold;
+}
+p:last-child {
+  font-weight: bold;
+}
+.active {
+  background-color: #e3faffc2;
+  padding: 10px;
+}
+p > span {
+  background-color: yellow;
+}
+

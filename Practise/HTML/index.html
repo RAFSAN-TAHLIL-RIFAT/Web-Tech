@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>E-Commerce Page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="../JS/script.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>My E-commerce Site</h1>
+    </header>
+
+    <div class="main-content">
+        <!-- Form 1: Add to Cart -->
+        <fieldset>
+            <legend>Add to Cart</legend>
+            <p>Product Price: <span id="price">500</span> Tk</p>
+            
+            <label>Quantity:</label>
+            <input type="number" id="qty" value="1" oninput="updatePrice()">
+            
+            <p>Total: <span id="total">500</span> Tk</p>
+            <p id="msg" style="color: green;"></p>
+        </fieldset>
+
+        <!-- Form 2: Checkout Form -->
+        <fieldset>
+            <legend>Checkout Form</legend>
+            <label>Address:</label><br>
+            <input type="text" id="address"><br><br>
+
+            <label>Delivery Location:</label>
+            <select id="delivery" onchange="updatePrice()">
+                <option value="50">Inside Dhaka (50 Tk)</option>
+                <option value="120">Outside Dhaka (120 Tk)</option>
+            </select>
+
+            <p>Final Price: <span id="finalPrice">550</span> Tk</p>
+
+            <input type="checkbox" id="terms" onclick="toggleBtn()">
+            <label>I agree to terms and conditions</label><br><br>
+
+            <button id="btn" style="display: none;">Submit</button>
+        </fieldset>
+    </div>
+
+    <footer>
+        <p>Copyright@2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
